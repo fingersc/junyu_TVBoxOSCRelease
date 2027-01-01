@@ -9,4 +9,4 @@
 This repo relies on the following third-party projects:
 - [CatVodTVOfficial/TVBoxOSC](https://github.com/CatVodTVOfficial/TVBoxOSC)
 - [q215613905/TVBoxOS](https://github.com/q215613905/TVBoxOS) (Updated: d5f500677a4da15c5836477352030d9ebb5cb37a)
-- [fingersc/TVBoxOS](https://github.com/fingersc/TVBoxOS) (Updated: 5a75cb32dd031b1a2192e60bdee04b97ca697a90)
+- [fingersc/TVBoxOS](https://github.com/fingersc/TVBoxOS) (Updated: 78c02d8f614c1416d795befe7fa7bd97c4a164c8)
